@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>peliculas</title>
+
+<style>
+	body {
+		background-color: #5a0f0f;
+		color: #f5e6e6;
+		text-align: center;
+		text-indent: 20px;
+		margin-left: 40px;
+		margin-right: 40px;
+		 cursor: crosshair;
+		font-family: "Courier New", monospace;
+		 filter: contrast(1.2) saturate(0.8);
+	}
+
+	img {
+		border-radius: 10px;
+		box-shadow: 0px 0px 10px black;
+		transition: transform 0.3s;
+		filter: brightness(0.8);
+		 border: 2px solid #ff1a1a;
+	}
+
+	img:hover {
+		transform: scale(1.1);
+	}
+
+	h4 {
+		color: #ff1a1a;
+		margin-top: 30px;
+    }
+p {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 10px;
+  border-radius: 10px;
+}
+.contenedor {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	justify-content: center;
+}
+
+.pelicula {
+	position: relative;
+	width: 150px;
+}
+
+.pelicula img {
+	width: 100%;
+}
+
+.info {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0,0,0,0.8);
+	color: white;
+	opacity: 0;
+	border-radius: 10px;
+	padding: 10px;
+	transition: opacity 0.3s;
+
+	overflow-y: auto; 
+}
+
+.pelicula:hover .info {
+	opacity: 1;
+}
+
+
+</style>
+
+
+
+
+
+</head>
+
+<body>
+
+ 
+
+<p>hola, ya se que esto no es parte de la practica pero pues como es mi página y me gusta hablar de peliculas me tomé la libertad de agregar este tambien (porfa no me repruebe por poner algo que no es). Lo bueno es que si un día no sabe que pelicula ver aqui hay recomendaciones, jejejej.</p>
+
+<hr style="border: 1px solid #ff4d4d;">
+
+<h3>peliculas que me gustan:</h3>
+<div class="contenedor">
+
+<div class="pelicula">
+
+	<img src="../img/mysteriousskin.jpg">
+
+	<div class="info">
+		<h4>Mysterious Skin</h4>
+		<p>Muestra cómo dos chicos lidian con un trauma compartido, cada uno de una forma muy diferente, es una película un poco difícil de ver pero vale la pena totalmente. 10000/10</p>
+	</div>
+
+</div>
+
+<div class="pelicula">
+	<img src="../img/bdnc.jpg">
+	<div class="info">
+		<h4>Boys don´t cry</h4>
+		<p>Basada en una historia real, cuenta la tragica historia de un joven transgénero y el como su vida se complica a causa de la transfobia. 100/10</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/images.jpg">
+	<div class="info">
+		<h4>Requiem for a Dream</h4>
+		<p>Un descenso devastador a la adicción de los protagonistas. Muy cruda y triste, pero sirve para concientizar. 10/10</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/precious.jpg">
+	<div class="info">
+		<h4>Precious</h4>
+		<p>La dura vida de una adolescente llena de problemas, que poco a poco encuentra apoyo para salir adelante. 100/10, lloré.</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/oofuego.jpg">
+	<div class="info">
+		<h4>Prisoners</h4>
+		<p>Un thriller donde un padre pierde a su hija y toma medidas cada vez más desesperadas para encontrarla. 10/10</p>
+	</div>
+</div>
+
+
+<div class="pelicula">
+	<img src="../img/papi.jpg">
+	<div class="info">
+		<h4>Nightcrawler</h4>
+<p>Un hombre desesperado por dinero descubre el periodismo criminalista y empieza a grabar escenas de crímenes y accidentes para venderlos a noticieros. 100/10</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/zodiacc.jpg">
+<div class="info">
+	<h4>Zodiac</h4>
+	<p>Años 70s, un asesino en serie que disfruta de burlarse de la policía. Nos muestra los intentos de los reporteros y la policía por encontrar al asesino. 10/10 </p>
+</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/spot.jpg">
+	<div class="info">
+		<h4>Spotlight</h4>
+		<p>Un grupo de periodistas investigan las alegaciones en contra de un cura acusado de abusar  de más de 80 chicos y sobre el encubrimiento de la iglesia católica ante los abusos sexuales.</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/when.jpg">
+	<div class="info">
+		<h4>Cuando acecha la maldad</h4>
+		<p>dos hermanos descubren a un hombre poseído, por intentar deshacerce de él de la forma incorrecta, desatan una maldición  que se extiende por el pueblo. 10/10</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/pauldanoteamo.jpg">
+	<div class="info">
+		<h4>The Batman</h4>
+		<p>Durante el segundo año de batman como justiciero en Gotham, batman investiga uba red de corrupción mientraz caza a The Riddler. (PAUL DANO ES MUY BUENO AQUÍ) 100000/10</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/papii.jpg">
+	<div class="info">
+		<h4>The Crow</h4>
+		<p>Eric Draven, un músico que es asesinado junto a su amada por una banda criminal, busca venganza guiado por un cuervo negro. 10000/10</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/kickass.jpg">
+	<div class="info">
+		<h4>Kick-Ass</h4>
+		<p>Un adolescente que intenta ser un superhéroe, pero no le sale muy bien... Dato: Aaron Taylor (kick ass) y Evan Peters (Todd Haynes) interpretan a quicksilver, uno es de marvel y el otro de fox, jeje. 9/10</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/deathgasm.jpg">
+	<div class="info">
+		<h4>Deathgasm</h4>
+		<p>Dos adolescentes metaleros forman una banda y por accidente tocan una antigua partitura maldita que desata un apocalipsis en su pueblo. Es una película muy rara jej 8/10</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/spree.jpg">
+	<div class="info">
+		<h4>Spree</h4>
+		<p>Un chico haría lo que fuera por ser famoso… literalmente. Me gusta el detalle de que el canal de Youtube del protagonista existe en la vida real. 10/10</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/grindhouse.jpg">
+	<div class="info">
+		<h4>Grindhouse</h4>
+		<p>Es el nombre que lleva la doble función de Planet Terror y Death Proof, esta colaboración entre Quentin Tarantino y Robert Rodriguez es un tributo al cine de explotación de los años 70. 9/10</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/zero.jpg">
+	<div class="info">
+		<h4>Zero Day</h4>
+		<p>Dos amigos planean una masacre escolar. Me parece interesante la forma de grabación. 10/10</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/rodd.jpg">
+	<div class="info">
+		<h4>Rodrick Rules</h4>
+		<p>La mejor de Diario de Greg (LO AMOO). Devon Bostick fue mi primer amor jeje... la película está buena. 10/10</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/clock.jpg">
+	<div class="info">
+		<h4>A Clockwork Orange</h4>
+		<p>Un joven obsesionado con la ultraviolencia, lider de una pandilla juvenil, es sometido a un tratamiento para cambiar su conducta.</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/lisa.jpg">
+<div class="info">
+	<h4>Lisa Frankenstein</h4>
+<p>Una extraña chica adolescente accidentalmente crea un vinculo con un cadáver cuando este revive de forma inesperada, poco a poco lo ayuda de una forma poco convencional a reconstruirse. 10/10</p>
+</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/american.jpg">
+<div class="info">
+	<h4>American Animals</h4>
+<p>Película basada en hechos reales sobre cuatro jovenes que planean un robo de libros exreaños. 10/10</p>
+</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/mich.jpg">
+<div class="info">
+	<h4>Michael (2011)</h4>
+<p>Un hombre que parece normal como cualquier otro... pero esconde un terrible secreto en su sotano, nadie sospecha de él. Perturbadora sin necesidad de ser explicita. 9/10</p>
+</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/lms.jpg">
+	<div class="info">
+		<h4>Little Miss Sunshine</h4>
+		<p> Road Movie sobre una familia disfuncional que viaja a California para que Olive participe en un concurzo de belleza. Es un caótico que de cierta forma une a los miembros de la familia. 10/10</p>
+	</div>
+</div>
+
+<div class="pelicula">
+	<img src="../img/sdt.jpg">
+	<div class="info">
+		<h4>Super Dark Times</h4>
+ <p>Dos mejores amigos encubren un terrible accidente y su amistad poco a poco se destroza cada vez más. 9/10</p>
+	</div>
+</div>
+
+
+<div class="pelicula">
+	<img src="../img/pou.jpg">
+	<div class="info">
+		<h4>The Poughkeepsie Tapes</h4>
+		<p>Falso documental sobre cintas snuff encontradas en Nueva York. Muy impactante incluso sin ser explicito. 10/10</p>
+	</div>
+</div>
+</div>
+<hr style="border: 1px solid #ff4d4d;">
+	<ul>
+		<li><a href="../index.html">atras</a></li>
+	</ul>
+</body>
+</html>
